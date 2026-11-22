@@ -16,6 +16,7 @@ Featured Projects:
   Fitness.AI_Bot: "@donikcoach_bot"
   Watch.Store: alharameenuz.uz
   Learning.Platform: runcode-web.vercel.app
+  Your Ultimate Job: jobify.uz
 
 GitHub Accounts:
   Main.Account: github.com/AbdullayevTemurmalik
