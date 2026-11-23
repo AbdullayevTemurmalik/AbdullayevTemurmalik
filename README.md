@@ -34,7 +34,7 @@ DevOps: Railway, Docker, Git, Linux
 Hobbies: System Architecture, Algorithm Optimization, AI Agents & Automation
 
 Contact.Telegram: "@TM_Backdev"
-Contact.Portfolio: temurmalikdev.vercel.app
+Contact.Portfolio: temurmalik.vercel.app
 Contact.Codewars: AbdullayevTemurmalik (3 kyu | 1,380+ Honor)
 Contact.Email: tmaq77@gmail.com
 ```
